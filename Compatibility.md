@@ -38,10 +38,10 @@ highestAverage(seriesList, n)                                             |  0.9
 highestCurrent(seriesList, n)                                             |  0.9.9  | Supported
 highestMax(seriesList, n)                                                 |  0.9.9  | Supported
 hitcount(seriesList, intervalString, alignToInterval=False)               |  0.9.10 | Supported
-holtWintersAberration(seriesList, delta=3)                                |  0.9.10 |
-holtWintersConfidenceArea(seriesList, delta=3)                            |  0.9.10 |
-holtWintersConfidenceBands(seriesList, delta=3)                           |  0.9.10 |
-holtWintersForecast(seriesList)                                           |  0.9.10 |
+holtWintersAberration(seriesList, delta=3)                                |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
+holtWintersConfidenceArea(seriesList, delta=3)                            |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
+holtWintersConfidenceBands(seriesList, delta=3)                           |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
+holtWintersForecast(seriesList)                                           |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
 identity(name)                                                            |  0.9.11 |
 integral(seriesList)                                                      |  0.9.9  | Supported
 invert(seriesList)                                                        |  latest | Supported
@@ -92,7 +92,7 @@ sortByMinima(seriesList)                                                  |  0.9
 sortByName(seriesList)                                                    |  latest | Supported
 sortByTotal(seriesList)                                                   |  latest | Supported
 squareRoot(seriesList)                                                    |  latest |
-stacked(seriesLists, stackName='__DEFAULT__')                             |  0.9.10 |
+stacked(seriesLists, stackName='__DEFAULT__')                             |  0.9.10 | [#74](/dgryski/carbonapi/issues/74)
 stddevSeries(*seriesLists)                                                |  0.9.11 |
 stdev(seriesList, points, windowTolerance=0.1)                            |  0.9.10 | Supported + alias stddev()
 substr(seriesList, start=0, stop=0)                                       |  0.9.9  |
