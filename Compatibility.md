@@ -1,3 +1,5 @@
+**Note:** _Version_ listed in the table below represents the earliest graphite version where the function appeared with the current signature. In **most** cases this was when the function was introduced.
+
 Graphite Function                                                         | Version | Carbon API
 :------------------------------------------------------------------------ | :------ | :---------
 absolute(seriesList)                                                      |  0.9.10 | Supported
@@ -75,7 +77,7 @@ pow(seriesList, factor)                                                   |  lat
 randomWalkFunction(name, step=60), Short Alias: randomWalk()              |  latest |
 rangeOfSeries(*seriesLists)                                               |  0.9.10 |
 reduceSeries(seriesLists, reduceFunction, reduceNode, *reduceMatchers)    |  latest |
-+ reduce() Short form of reduceSeries()                                   |  _____  |
++ reduce() Short form of reduceSeries()                                   |  - - -  |
 removeAbovePercentile(seriesList, n)                                      |  0.9.10 |
 removeAboveValue(seriesList, n)                                           |  0.9.10 |
 removeBelowPercentile(seriesList, n)                                      |  0.9.10 |
