@@ -4,7 +4,7 @@ absolute(seriesList)                                                      |  0.9
 aggregateLine(seriesList, func='avg')                                     |  latest |
 alias(seriesList, newName)                                                |  0.9.9  | Supported
 aliasByMetric(seriesList)                                                 |  0.9.10 | Supported
-aliasByNode(seriesList, *nodes)                                           |  0.9.9  | Supported [1] 
+aliasByNode(seriesList, *nodes)                                           |  0.9.9  | Supported <sup>[1](#footnote-1)</sup>
 aliasSub(seriesList, search, replace)                                     |  0.9.10 | Supported
 alpha(seriesList, alpha)                                                  |  0.9.10 |
 areaBetween(seriesList)                                                   |  0.9.10 |
@@ -16,14 +16,14 @@ averageSeries(*seriesLists), Short Alias: avg()                           |  0.9
 averageSeriesWithWildcards(seriesList, *position)                         |  0.9.10 |
 cactiStyle(seriesList, system=None)                                       |  0.9.11 |
 changed(seriesList)                                                       |  0.9.13 |
-color(seriesList, theColor)                                               |  0.9.9  | Supported [2]
+color(seriesList, theColor)                                               |  0.9.9  | Supported <sup>[2](#footnote-2)</sup>
 consolidateBy(seriesList, consolidationFunc)                              |  0.9.11 |
 cumulative(seriesList, consolidationFunc='sum')                           |  latest |
 constantLine(value)                                                       |  0.9.9  |
 countSeries(*seriesLists)                                                 |  0.9.11 |
 currentAbove(seriesList, n)                                               |  0.9.9  | Supported
 currentBelow(seriesList, n)                                               |  0.9.9  | Supported
-dashed(*seriesList)                                                       |  0.9.9  | Supported [2]
+dashed(*seriesList)                                                       |  0.9.9  | Supported <sup>[2](#footnote-2)</sup>
 derivative(seriesList)                                                    |  0.9.9  | Supported
 diffSeries(*seriesLists)                                                  |  0.9.9  | Supported
 divideSeries(dividendSeriesList, divisorSeries)                           |  0.9.13 | Supported
@@ -84,7 +84,7 @@ removeBetweenPercentile(seriesList, n)                                    |  lat
 removeEmptySeries(seriesList)                                             |  latest |
 scale(seriesList, factor)                                                 |  0.9.9  | Supported
 scaleToSeconds(seriesList, seconds)                                       |  0.9.10 | Supported
-secondYAxis(seriesList)                                                   |  0.9.10 | Supported [2] 
+secondYAxis(seriesList)                                                   |  0.9.10 | Supported <sup>[2](#footnote-2)</sup> 
 sinFunction(name, amplitude=1, step=60), Short Alias: sin()               |  latest |
 smartSummarize(seriesList, intervalString, func='sum', alignToFrom=False) |  0.9.10 |
 sortByMaxima(seriesList)                                                  |  0.9.9  | Supported
@@ -108,5 +108,9 @@ transformNull(seriesList, default=0)                                      |  0.9
 useSeriesAbove(seriesList, value, search, replace)                        |  0.9.10 |
 weightedAverage(seriesListAvg, seriesListWeight, node)                    |  latest |
 
-1: Carbonapi regex match replace is "$1" vs "\1"
-2: Rendered graph support is experimental
+
+-----
+
+<a name="footnote-1"></a><sup>1</sup>: Carbonapi regex match replace is "$1" vs "\1"
+
+<a name="footnote-2"></a><sup>2</sup>: Rendered graph support is experimental
