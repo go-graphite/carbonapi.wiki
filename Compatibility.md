@@ -43,12 +43,13 @@ hitcount(seriesList, intervalString, alignToInterval=False)               |  0.9
 holtWintersAberration(seriesList, delta=3)                                |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
 holtWintersConfidenceArea(seriesList, delta=3)                            |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
 holtWintersConfidenceBands(seriesList, delta=3)                           |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
-holtWintersForecast(seriesList)                                           |  0.9.10 | [#66](/dgryski/carbonapi/issues/66)
+holtWintersForecast(seriesList)                                           |  0.9.10 | Supported - but see: [#66](/dgryski/carbonapi/issues/66)
 identity(name)                                                            |  0.9.11 |
 integral(seriesList)                                                      |  0.9.9  | Supported
 invert(seriesList)                                                        |  latest | Supported
 isNonNull(seriesList)                                                     |  latest | Supported (also isNotNull alias)
 keepLastValue(seriesList, limit=inf)                                      |  0.9.11 | Supported
+kolmogorovSmirnovTest2(series, series, points|"interval") alias ksTest2() |  not in graphite | Experimental
 legendValue(seriesList, *valueTypes)                                      |  0.9.10 |
 limit(seriesList, n)                                                      |  0.9.9  | Supported
 lineWidth(seriesList, width)                                              |  0.9.9  |
@@ -71,6 +72,8 @@ nPercentile(seriesList, n)                                                |  0.9
 nonNegativeDerivative(seriesList, maxValue=None)                          |  0.9.9  | Supported
 offset(seriesList, factor)                                                |  0.9.9  |
 offsetToZero(seriesList)                                                  |  latest | Supported
+pearson(series, series, n)                                                |  not in graphite | Experimental
+pearsonClosest(series, seriesList, windowSize, direction="abs")           |  not in graphite | Experimental
 perSecond(seriesList, maxValue=None)                                      |  0.9.13 |
 percentileOfSeries(seriesList, n, interpolate=False)                      |  0.9.10 | Supported
 pow(seriesList, factor)                                                   |  latest |
@@ -106,6 +109,7 @@ timeFunction(name, step=60), Short Alias: time()                          |  lat
 timeShift(seriesList, timeShift, resetEnd=True)                           |  0.9.11 | Supported
 timeSlice(seriesList, startSliceAt, endSliceAt='now')                     |  latest |
 timeStack(seriesList, timeShiftUnit, timeShiftStart, timeShiftEnd)        |  0.9.11 |
+tukeyAbove(seriesList, interval, basis, n)                                |  not in graphite | Experimental
 transformNull(seriesList, default=0)                                      |  0.9.10 | Supported
 useSeriesAbove(seriesList, value, search, replace)                        |  0.9.10 |
 weightedAverage(seriesListAvg, seriesListWeight, node)                    |  latest |
