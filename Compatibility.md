@@ -49,7 +49,7 @@ integral(seriesList)                                                      |  0.9
 invert(seriesList)                                                        |  latest | Supported
 isNonNull(seriesList)                                                     |  latest | Supported (also isNotNull alias)
 keepLastValue(seriesList, limit=inf)                                      |  0.9.11 | Supported
-kolmogorovSmirnovTest2(series, series, points|"interval") alias ksTest2() |  not in graphite | Experimental
+kolmogorovSmirnovTest2(series, series, windowSize) alias ksTest2()        |  not in graphite | Experimental
 legendValue(seriesList, *valueTypes)                                      |  0.9.10 |
 limit(seriesList, n)                                                      |  0.9.9  | Supported
 lineWidth(seriesList, width)                                              |  0.9.9  |
