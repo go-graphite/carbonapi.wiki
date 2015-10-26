@@ -70,13 +70,13 @@ multiplySeries(*seriesLists)                                              |  0.9
 multiplySeriesWithWildcards(seriesList, *position)                        |  latest |
 nPercentile(seriesList, n)                                                |  0.9.9  | Supported
 nonNegativeDerivative(seriesList, maxValue=None)                          |  0.9.9  | Supported
-offset(seriesList, factor)                                                |  0.9.9  |
+offset(seriesList, factor)                                                |  0.9.9  | Supported
 offsetToZero(seriesList)                                                  |  latest | Supported
 pearson(series, series, n)                                                |  not in graphite | Experimental
 pearsonClosest(series, seriesList, windowSize, direction="abs")           |  not in graphite | Experimental
 perSecond(seriesList, maxValue=None)                                      |  0.9.13 |
 percentileOfSeries(seriesList, n, interpolate=False)                      |  0.9.10 | Supported
-pow(seriesList, factor)                                                   |  latest |
+pow(seriesList, factor)                                                   |  latest | Supported
 randomWalkFunction(name, step=60), Short Alias: randomWalk()              |  latest |
 rangeOfSeries(*seriesLists)                                               |  0.9.10 |
 reduceSeries(seriesLists, reduceFunction, reduceNode, *reduceMatchers)    |  latest |
@@ -96,7 +96,7 @@ sortByMaxima(seriesList)                                                  |  0.9
 sortByMinima(seriesList)                                                  |  0.9.9  | Supported
 sortByName(seriesList)                                                    |  latest | Supported
 sortByTotal(seriesList)                                                   |  latest | Supported
-squareRoot(seriesList)                                                    |  latest |
+squareRoot(seriesList)                                                    |  latest | Supported
 stacked(seriesLists, stackName='__DEFAULT__')                             |  0.9.10 | [#74](/dgryski/carbonapi/issues/74)
 stddevSeries(*seriesLists)                                                |  0.9.11 |
 stdev(seriesList, points, windowTolerance=0.1)                            |  0.9.10 | Supported + alias stddev()
