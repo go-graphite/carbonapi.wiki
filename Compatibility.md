@@ -74,7 +74,7 @@ offset(seriesList, factor)                                                |  0.9
 offsetToZero(seriesList)                                                  |  latest | Supported
 pearson(series, series, n)                                                |  not in graphite | Experimental
 pearsonClosest(series, seriesList, windowSize, direction="abs")           |  not in graphite | Experimental
-perSecond(seriesList, maxValue=None)                                      |  0.9.13 |
+perSecond(seriesList, maxValue=None)                                      |  0.9.13 | Supported
 percentileOfSeries(seriesList, n, interpolate=False)                      |  0.9.10 | Supported
 pow(seriesList, factor)                                                   |  latest | Supported
 randomWalkFunction(name, step=60), Short Alias: randomWalk()              |  latest |
