@@ -82,9 +82,9 @@ rangeOfSeries(*seriesLists)                                               |  0.9
 reduceSeries(seriesLists, reduceFunction, reduceNode, *reduceMatchers)    |  latest |
 + reduce() Short form of reduceSeries()                                   |  - - -  |
 removeAbovePercentile(seriesList, n)                                      |  0.9.10 |
-removeAboveValue(seriesList, n)                                           |  0.9.10 |
+removeAboveValue(seriesList, n)                                           |  0.9.10 | Supported
 removeBelowPercentile(seriesList, n)                                      |  0.9.10 |
-removeBelowValue(seriesList, n)                                           |  0.9.10 |
+removeBelowValue(seriesList, n)                                           |  0.9.10 | Supported
 removeBetweenPercentile(seriesList, n)                                    |  latest |
 removeEmptySeries(seriesList)                                             |  latest |
 scale(seriesList, factor)                                                 |  0.9.9  | Supported
