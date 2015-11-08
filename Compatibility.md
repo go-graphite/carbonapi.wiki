@@ -17,7 +17,7 @@ averageOutsidePercentile(seriesList, n)                                   |  lat
 averageSeries(*seriesLists), Short Alias: avg()                           |  0.9.9  | Supported
 averageSeriesWithWildcards(seriesList, *position)                         |  0.9.10 |
 cactiStyle(seriesList, system=None)                                       |  0.9.14 |
-changed(seriesList)                                                       |  0.9.14 | 
+changed(seriesList)                                                       |  0.9.14 | Supported
 color(seriesList, theColor)                                               |  0.9.9  | Supported <sup>[2](#footnote-2)</sup>
 consolidateBy(seriesList, consolidationFunc)                              |  0.9.14 |
 cumulative(seriesList, consolidationFunc='sum')                           |  0.9.14 |
