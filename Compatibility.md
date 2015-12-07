@@ -109,7 +109,8 @@ timeFunction(name, step=60), Short Alias: time()                          |  lat
 timeShift(seriesList, timeShift, resetEnd=True)                           |  0.9.11 | Supported
 timeSlice(seriesList, startSliceAt, endSliceAt='now')                     |  latest |
 timeStack(seriesList, timeShiftUnit, timeShiftStart, timeShiftEnd)        |  0.9.14 |
-tukeyAbove(seriesList, interval, basis, n)                                |  not in graphite | Experimental
+tukeyAbove(seriesList, basis, n, interval=0)                              |  not in graphite | Experimental
+tukeyBelow(seriesList, basis, n, interval=0)                              |  not in graphite | Experimental
 transformNull(seriesList, default=0)                                      |  0.9.10 | Supported
 useSeriesAbove(seriesList, value, search, replace)                        |  0.9.10 |
 weightedAverage(seriesListAvg, seriesListWeight, node)                    |  latest |
