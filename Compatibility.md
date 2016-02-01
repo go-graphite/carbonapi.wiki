@@ -81,9 +81,9 @@ randomWalkFunction(name, step=60), Short Alias: randomWalk()              |  0.9
 rangeOfSeries(*seriesLists)                                               |  0.9.10 |
 reduceSeries(seriesLists, reduceFunction, reduceNode, *reduceMatchers)    |  0.9.14 |
 + reduce() Short form of reduceSeries()                                   |  - - -  |
-removeAbovePercentile(seriesList, n)                                      |  0.9.10 |
+removeAbovePercentile(seriesList, n)                                      |  0.9.10 | Supported
 removeAboveValue(seriesList, n)                                           |  0.9.10 | Supported
-removeBelowPercentile(seriesList, n)                                      |  0.9.10 |
+removeBelowPercentile(seriesList, n)                                      |  0.9.10 | Supported
 removeBelowValue(seriesList, n)                                           |  0.9.10 | Supported
 removeBetweenPercentile(seriesList, n)                                    |  0.9.11 |
 removeEmptySeries(seriesList)                                             |  0.9.14 |
