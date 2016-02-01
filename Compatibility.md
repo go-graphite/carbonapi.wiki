@@ -108,7 +108,7 @@ threshold(value, label=None, color=None)                                  |  0.9
 timeFunction(name, step=60), Short Alias: time()                          |  0.9.9  |
 timeShift(seriesList, timeShift, resetEnd=True)                           |  0.9.11 | Supported
 timeSlice(seriesList, startSliceAt, endSliceAt='now')                     |  0.9.14 |
-timeStack(seriesList, timeShiftUnit, timeShiftStart, timeShiftEnd)        |  0.9.14 |
+timeStack(seriesList, timeShiftUnit, timeShiftStart, timeShiftEnd)        |  0.9.14 | Supported
 tukeyAbove(seriesList, basis, n, interval=0)                              |  not in graphite | Experimental
 tukeyBelow(seriesList, basis, n, interval=0)                              |  not in graphite | Experimental
 transformNull(seriesList, default=0)                                      |  0.9.10 | Supported
