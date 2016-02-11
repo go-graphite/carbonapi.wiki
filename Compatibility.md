@@ -86,7 +86,7 @@ removeAboveValue(seriesList, n)                                           |  0.9
 removeBelowPercentile(seriesList, n)                                      |  0.9.10 | Supported
 removeBelowValue(seriesList, n)                                           |  0.9.10 | Supported
 removeBetweenPercentile(seriesList, n)                                    |  0.9.11 |
-removeEmptySeries(seriesList)                                             |  0.9.14 |
+removeEmptySeries(seriesList)                                             |  0.9.14 | 
 scale(seriesList, factor)                                                 |  0.9.9  | Supported
 scaleToSeconds(seriesList, seconds)                                       |  0.9.10 | Supported
 secondYAxis(seriesList)                                                   |  0.9.10 | Supported <sup>[2](#footnote-2)</sup> 
@@ -105,7 +105,7 @@ sumSeries(*seriesLists), Short form: sum()                                |  0.9
 sumSeriesWithWildcards(seriesList, *position)                             |  0.9.10 | Supported
 summarize(seriesList, intervalString, func='sum', alignToFrom=False)      |  0.9.9  | Supported
 threshold(value, label=None, color=None)                                  |  0.9.9  |
-timeFunction(name, step=60), Short Alias: time()                          |  0.9.9  |
+timeFunction(name, step=60), Short Alias: time()                          |  0.9.9  | Supported
 timeShift(seriesList, timeShift, resetEnd=True)                           |  0.9.11 | Supported
 timeSlice(seriesList, startSliceAt, endSliceAt='now')                     |  0.9.14 |
 timeStack(seriesList, timeShiftUnit, timeShiftStart, timeShiftEnd)        |  0.9.14 | Supported
