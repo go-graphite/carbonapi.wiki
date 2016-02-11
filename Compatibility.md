@@ -86,7 +86,8 @@ removeAboveValue(seriesList, n)                                           |  0.9
 removeBelowPercentile(seriesList, n)                                      |  0.9.10 | Supported
 removeBelowValue(seriesList, n)                                           |  0.9.10 | Supported
 removeBetweenPercentile(seriesList, n)                                    |  0.9.11 |
-removeEmptySeries(seriesList)                                             |  0.9.14 | 
+removeEmptySeries(seriesList)                                             |  0.9.14 | Supported
+removeZeroSeries(seriesList)                                              |  0.9.14 | Supported
 scale(seriesList, factor)                                                 |  0.9.9  | Supported
 scaleToSeconds(seriesList, seconds)                                       |  0.9.10 | Supported
 secondYAxis(seriesList)                                                   |  0.9.10 | Supported <sup>[2](#footnote-2)</sup> 
