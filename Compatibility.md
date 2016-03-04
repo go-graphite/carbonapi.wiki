@@ -95,7 +95,8 @@ sinFunction(name, amplitude=1, step=60), Short Alias: sin()               |  0.9
 smartSummarize(seriesList, intervalString, func='sum', alignToFrom=False) |  0.9.10 |
 sortByMaxima(seriesList)                                                  |  0.9.9  | Supported
 sortByMinima(seriesList)                                                  |  0.9.9  | Supported
-sortByName(seriesList)                                                    |  0.9.15 | sortByTotal(seriesList)                                                   |  0.9.11 | Supported
+sortByName(seriesList)                                                    |  0.9.15 | Supported
+sortByTotal(seriesList)                                                   |  0.9.11 | Supported
 squareRoot(seriesList)                                                    |  0.9.14 | Supported
 stacked(seriesLists, stackName='__DEFAULT__')                             |  0.9.10 | [#74](/dgryski/carbonapi/issues/74)
 stddevSeries(*seriesLists)                                                |  0.9.14 |
