@@ -1,3 +1,90 @@
+# URI Parameters
+
+## /render/?...
+
+* `target` : graphite series, seriesList or function (likely containing series or seriesList)
+* `from`, `until` : time specifiers. Eg. "1d", "10min", "04:37_20150822", "now", "today", ... (**NOTE** does not handle timezones the same as graphite)
+* `format` : support graphite values of { json, raw, pickle, csv, png } adds { protobuf } and does not support { svg, pdf }
+* `jsonp` : (...)
+* `noCache` : prevent query-response caching (which is 60s if enabled)
+* `cacheTimeout` : override default result cache (60s)
+* `rawdata` -or- `rawData` : true for `format=raw`
+
+**Explicitly NOT supported**
+* `_salt`
+* `_ts`
+* `_t`
+
+_When `format=png`_ (default if not specified)
+* `width`, `height` : number of pixels (default: width=330 , height=250)
+* `margin` : (10)
+* `logBase` : Y-scale should use. Recognizes "e" or a floating point ( >= 1 )
+* `fgcolor` : foreground color
+* `bgcolor` : background color
+* `majorLine` : major line color
+* `minorLine` : minor line color
+* `fontName` : ("Sans")
+* `fontSize` : (10.0)
+* `fontBold` : (false)
+* `fontItalic` : (false)
+* `graphOnly` : (false)
+* `hideLegend` : (false) (**NOTE** if not defined and >10 result metrics this becomes true)
+* `hideGrid` : (false)
+* `hideAxes` : (false)
+* `hideYAxis` : (false)
+* `hideXAxis` : (false)
+* `yAxisSide` : ("left")
+* `connectedLimit` : number of missing points to bridge when `linemode` is not one of { "slope", "staircase" } likely "connected" (4294967296)
+* `lineMode` : ("slope")
+* `areaMode` : ("none") also recognizes { "first", "all", "stacked" }
+* `areaAlpha` : ( <not defined> ) float value for area alpha
+* `pieMode` : ("average") also recognizes { "maximum", "minimum" } (**NOTE** pie graph support is explicitly unplanned)
+* `lineWidth` : (1.2) float value for line width
+* `dashed` : (false) dashed lines
+* `rightWidth` : (1.2) ...
+* `rightDashed` : (false)
+* `rightColor` : ...
+* `leftWidth` : (1.2)
+* `leftDashed` : (false)
+* `leftColor` : ...
+* `title` : ("") graph title
+* `vtitle` : ("") ...
+* `vtitleRight` : ("") ...
+* `colorList` : ("blue,green,red,purple,yellow,aqua,grey,magenta,pink,gold,rose")
+* `majorGridLineColor` : ("rose")
+* `minorGridLineColor` : ("grey")
+* `uniqueLegend` : (false)
+* `drawNullAsZero` : (false) (**NOTE** affects display only - does not translate missing values to zero in functions. For that use ...)
+* `drawAsInfinite` : (false) ...
+* `yMin` : <undefined>
+* `yMax` : <undefined>
+* `yStep` : <undefined>
+* `xMin` : <undefined>
+* `xMax` : <undefined>
+* `xStep` : <undefined>
+* `xFormat` : ("") ...
+* `minorY` : (1) ...
+* `yMinLeft` : <undefined>
+* `yMinRight` : <undefined>
+* `yMaxLeft` : <undefined>
+* `yMaxRight` : <undefined>
+* `yStepL` : <undefined>
+* `ySTepR` : <undefined>
+* `yLimitLeft` : <undefined>
+* `yLimitRight` : <undefined>
+* `yUnitSystem` : ("si") also recognizes { "binary" }
+* `yDivisors` : (4,5,6) ...
+
+## /metrics/find/?
+
+* `format` : ("treejson") also recognizes { "json" (same as "treejson"), "completer"
+* `jsonp` : ...
+* `query` : the metric or glob-pattern to find
+
+---
+
+# Functions
+
 **Note:** _Version_ listed in the table below represents the earliest graphite version where the function appeared with the current signature. In **most** cases this was when the function was introduced.
 
 Graphite Function                                                         | Version | Carbon API
@@ -115,7 +202,6 @@ tukeyBelow(seriesList, basis, n, interval=0)                              |  not
 transformNull(seriesList, default=0)                                      |  0.9.10 | Supported
 useSeriesAbove(seriesList, value, search, replace)                        |  0.9.10 |
 weightedAverage(seriesListAvg, seriesListWeight, node)                    |  0.9.14 |
-
 
 -----
 
