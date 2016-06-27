@@ -106,7 +106,7 @@ averageSeriesWithWildcards(seriesList, *position)                         |  0.9
 cactiStyle(seriesList, system=None)                                       |  0.9.14 |
 changed(seriesList)                                                       |  0.9.14 | Supported
 color(seriesList, theColor)                                               |  0.9.9  | Supported <sup>[2](#footnote-2)</sup>
-consolidateBy(seriesList, consolidationFunc)                              |  0.9.14 |
+consolidateBy(seriesList, consolidationFunc)                              |  0.9.14 | Supported
 cumulative(seriesList, consolidationFunc='sum')                           |  0.9.14 |
 constantLine(value)                                                       |  0.9.9  |
 countSeries(*seriesLists)                                                 |  0.9.14 |
