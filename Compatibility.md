@@ -77,7 +77,7 @@ _When `format=png`_ (default if not specified)
 
 ## /metrics/find/?
 
-* `format` : ("treejson") also recognizes { "json" (same as "treejson"), "completer"
+* `format` : ("treejson") also recognizes { "json" (same as "treejson"), "completer", "raw" }
 * `jsonp` : ...
 * `query` : the metric or glob-pattern to find
 
